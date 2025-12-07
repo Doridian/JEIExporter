@@ -1,5 +1,6 @@
 ## General stuff to keep the repo clean
 *.class
+*.jar
 dist
 download
 .DS_Store
